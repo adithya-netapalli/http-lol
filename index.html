@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HTTP.LOL - HTTP Status Codes</title>
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="shortcut icon" href="#" type="image/x-icon" />
+    <script src="./js/script.js" defer></script>
+  </head>
+
+  <body>
+    <header>
+      <nav>
+        <h2 class="logo">HTTP.LOL</h2>
+        <button
+          type="button"
+          class="hamburger"
+          aria-expanded="false"
+          aria-controls="nav-menu"
+        >
+          ☰
+        </button>
+
+        <ul class="nav-links" id="nav-menu">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#explore">Explore Codes</a></li>
+          <!-- <li><a href="#quiz">Quiz</a></li> -->
+          <li><a href="#premium">Premium PDF</a></li>
+        </ul>
+
+        <button type="button" class="cta cta-nav">Get PDF - ₹9</button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-content">
+          <h1>
+            HTTP Status Codes,<br />
+            Without the Headache.
+          </h1>
+          <p class="hero-description">
+            Understand HTTP status codes with simple explanations, <br />
+            real-world examples, quizzes, and memes.
+          </p>
+          <a href="#explore" class="cta cta-primary anchor-style-removal">
+            Clear Your Confusion
+          </a>
+        </div>
+
+        <div class="hero-right">
+          <div class="hero-terminal">
+            <div class="terminal-request">
+              <span class="terminal-method">GET</span>
+              <span class="terminal-path">/api/users/999</span>
+            </div>
+
+            <p class="terminal-bracket">{</p>
+            <p class="terminal-key">
+              "status": <span class="terminal-number">404</span>,
+            </p>
+            <p class="terminal-key">
+              "error": <span class="terminal-string">"Not Found"</span>,
+            </p>
+            <p class="terminal-key">
+              "message":
+              <span class="terminal-message">"User dorakaledu bhayya!"</span>
+            </p>
+            <p class="terminal-bracket">}</p>
+          </div>
+          <!-- <div class="creator-credit">
+            <span class="creator-img"
+              ><img src="./images/image.png" alt=""
+            /></span>
+            <span class="creator-name"><b>Built by Adithya</b></span>
+          </div> -->
+        </div>
+      </section>
+      <section class="explore-codes" id="explore">
+        <div class="section-heading">
+          <h2>
+            <span>Popular</span>
+            <span class="light-color">HTTP Status Codes</span>
+          </h2>
+          <p>
+            Learn 12 popular HTTP status codes through simple explanations and
+            Telugu examples.
+          </p>
+        </div>
+
+        <div class="codes-container">
+          <div class="code-card">
+            <h3 class="code-number success">200</h3>
+            <h3>OK</h3>
+            <span class="code-category success">2xx · Success</span>
+            <p class="code-meme">"Adigindi ichesa ra, inka enti!"</p>
+            <a href="/codes/200" class="view-details">View details</a>
+          </div>
+
+          <div class="code-card">
+            <h3 class="code-number success">201</h3>
+            <h3>Created</h3>
+            <span class="code-category success">2xx · Success</span>
+            <p class="code-meme">"Kotha account ready ra! "</p>
+            <a href="/codes/201" class="view-details">View details</a>
+          </div>
+
+          <div class="code-card">
+            <h3 class="code-number redirection">301</h3>
+            <h3>Moved Permanently</h3>
+            <span class="code-category redirection">3xx · Redirection</span>
+            <p class="code-meme">
+              "Aa illu khali chesam ra, kotha address ki permanent ga shift
+              ayyam."
+            </p>
+            <a href="/codes/301" class="view-details">View details</a>
+          </div>
+
+          <div class="code-card">
+            <h3 class="code-number redirection">302</h3>
+            <h3>Found</h3>
+            <span class="code-category redirection">3xx · Redirection</span>
+            <p class="code-meme">
+              "Ippatiki pakkintlo unnam, kaani malli vasthamu."
+            </p>
+            <a href="/codes/302" class="view-details">View details</a>
+          </div>
+
+          <div class="code-card">
+            <h3 class="code-number client-error">400</h3>
+            <h3>Bad Request</h3>
+            <span class="code-category client-error">4xx · Client Error</span>
+            <p class="code-meme">
+              "Em adiguthunnavo ardham kaavatledu ra, request sariga pampu."
+            </p>
+            <a href="/codes/400" class="view-details">View details</a>
+          </div>
+
+          <div class="code-card">
+            <h3 class="code-number client-error">401</h3>
+            <h3>Unauthorized</h3>
+            <span class="code-category client-error">4xx · Client Error</span>
+            <p class="code-meme">"Nuvvu evaru ra? Mundu login chey."</p>
+            <a href="/codes/401" class="view-details">View details</a>
+          </div>
+
+          <div class="code-card">
+            <h3 class="code-number client-error">403</h3>
+            <h3>Forbidden</h3>
+            <span class="code-category client-error">4xx · Client Error</span>
+            <p class="code-meme">
+              "Nuvvu evaro telusu, kaani lopaliki ravadaniki permission ledu."
+            </p>
+            <a href="/codes/403" class="view-details">View details</a>
+          </div>
+
+          <div class="code-card">
+            <h3 class="code-number client-error">404</h3>
+            <h3>Not Found</h3>
+            <span class="code-category client-error">4xx · Client Error</span>
+            <p class="code-meme">
+              "Nuvvu vetukuthunnav... kaani server daggara adi ledu ra!"
+            </p>
+            <a href="/codes/404" class="view-details">View details</a>
+          </div>
+
+          <div class="code-card">
+            <h3 class="code-number client-error">429</h3>
+            <h3>Too Many Requests</h3>
+            <span class="code-category client-error">4xx · Client Error</span>
+            <p class="code-meme">
+              "Aagu ra babu! Okesari inni requests aa? Konchem rest teesko."
+            </p>
+            <a href="./codes/429.html" class="view-details">View details</a>
+          </div>
+
+          <div class="code-card">
+            <h3 class="code-number server-error">500</h3>
+            <h3>Internal Server Error</h3>
+            <span class="code-category server-error">5xx · Server Error</span>
+            <p class="code-meme">
+              "Server lo edo pedda godava jarigindi, nee tappu kaadu bava."
+            </p>
+            <a href="/codes/500" class="view-details">View details</a>
+          </div>
+
+          <div class="code-card">
+            <h3 class="code-number server-error">502</h3>
+            <h3>Bad Gateway</h3>
+            <span class="code-category server-error">5xx · Server Error</span>
+            <p class="code-meme">
+              "Madhyalo unna vaadu tappu message techadu."
+            </p>
+            <a href="/codes/502" class="view-details">View details</a>
+          </div>
+
+          <div class="code-card">
+            <h3 class="code-number server-error">503</h3>
+            <h3>Service Unavailable</h3>
+            <span class="code-category server-error">5xx · Server Error</span>
+            <p class="code-meme">
+              "Server busy ga undi leda maintenance lo undi, tarvatha raa."
+            </p>
+            <a href="/codes/503" class="view-details">View details</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="categories-section">
+        <div class="categories-container">
+          <div class="categories-heading">
+            <h2>
+              <span>Explore by </span><span class="light-color">Category</span>
+            </h2>
+            <p>Understand HTTP status codes through five simple categories.</p>
+          </div>
+
+          <div class="categories-grid">
+            <div class="category-card">
+              <img
+                src="images/1xx-meme.png"
+                alt="1xx Informational category meme"
+              />
+              <div class="category-content">
+                <span>1XX</span>
+                <h3>Informational</h3>
+                <p>
+                  The server has received the request and is continuing to
+                  process it.
+                </p>
+              </div>
+            </div>
+
+            <div class="category-card">
+              <img src="images/2xx-meme.png" alt="2xx Success category meme" />
+              <div class="category-content">
+                <span>2XX</span>
+                <h3>Success</h3>
+                <p>
+                  The request was successfully received, understood, and
+                  processed by the server.
+                </p>
+              </div>
+            </div>
+
+            <div class="category-card">
+              <img
+                src="images/3xx-meme.png"
+                alt="3xx Redirection category meme"
+              />
+              <div class="category-content">
+                <span>3XX</span>
+                <h3>Redirection</h3>
+                <p>
+                  The client needs to take another action, usually by accessing
+                  a different URL.
+                </p>
+              </div>
+            </div>
+
+            <div class="category-card">
+              <img
+                src="images/4xx-meme.png"
+                alt="4xx Client Error category meme"
+              />
+              <div class="category-content">
+                <span>4XX</span>
+                <h3>Client Error</h3>
+                <p>
+                  The request has an issue, such as invalid information or
+                  insufficient permission.
+                </p>
+              </div>
+            </div>
+
+            <div class="category-card">
+              <img
+                src="images/5xx-meme.png"
+                alt="5xx Server Error category meme"
+              />
+              <div class="category-content">
+                <span>5XX</span>
+                <h3>Server Error</h3>
+                <p>
+                  The server encountered a problem while trying to process a
+                  valid request.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
