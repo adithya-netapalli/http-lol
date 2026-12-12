@@ -238,3 +238,18 @@ node_modules/
 # Build output
 dist/
 
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Private premium content
+backend/private/
+
+# Testing
+.pytest_cache/
